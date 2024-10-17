@@ -48,8 +48,8 @@ Le Minimum Viable Product (MVP) doit inclure les fonctionnalités essentielles q
 Fonctionnalités du MVP :
 * Système de narration dynamique :
 
-Les descriptions évoluent en fonction des actions du joueur, comme la prise d'un objet qui modifie les interactions avec le monde.
-L’objectif est que l’histoire semble vivante et réactive dès le début.
+> Les descriptions évoluent en fonction des actions du joueur, comme la prise d'un objet qui modifie les interactions avec le monde.
+> L’objectif est que l’histoire semble vivante et réactive dès le début.
 * Système de choix à embranchements :
 
-Chaque décision doit avoir un impact immédiat, même simple (par exemple, ouvrir ou fermer un chemin).
+> Chaque décision doit avoir un impact immédiat, même simple (par exemple, ouvrir ou fermer un chemin).
