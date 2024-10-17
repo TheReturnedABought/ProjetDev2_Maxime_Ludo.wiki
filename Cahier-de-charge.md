@@ -31,7 +31,7 @@ Le jeu s'adresse principalement à des amateurs de jeux narratifs et d'aventures
 10. Aide pour les débutants : Commande « aide » pour rappeler les commandes disponibles à tout moment.
 
 ## Contraintes :
-La cliente souhaite que le développement de l’application soit effectué en Python pour fonctionner sur des ordinateurs (Windows/Linux/macOS) sans connexion Internet, avec des sauvegardes locales sous forme de fichiers texte.
+La cliente souhaite que le développement de l’application soit effectué en Python pour fonctionner sur des ordinateurs (Windows/Linux/macOS) sans connexion Internet, avec des sauvegardes locales sous forme de fichiers texte. Le code doit etre lisible et accessible.
 
 ## Charte graphique / ergonomie :
 * Design minimaliste : Interface épurée, principalement en texte, sans éléments visuellement encombrants, pour éviter de distraire le joueur.
