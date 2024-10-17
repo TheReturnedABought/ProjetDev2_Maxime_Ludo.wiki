@@ -46,10 +46,11 @@ La cliente souhaite que le développement de l’application soit effectué en P
 
 ## Enveloppe budgétaire : 
 Le client prévoit un minimum de 17 000 euros pour le développement du jeu étendu sur une durée de 1000 heures soit 17 euros/h HTVA. Le budget peut être augmenter si des imprévus surviennent.
-
+(En realité on est etudiant et donc notre budget est 0 euros et est fait dans un cadre educatif)
 
 ## Planification :
 Le projet est prévu sur une période de 2 mois. Le projet sera créé de façon itérative. Chaque membre de groupe créera les packages et puis au bout d’une semaine une analyse sera faite pour les besoins des prochaines itérations. 
+
 ## Prototype / MVP : 
 Le Minimum Viable Product (MVP) doit inclure les fonctionnalités essentielles qui permettent déjà d'offrir une expérience immersive et engageante, sans complexité excessive. Elle permet de tester les mechaniques de base du projet. Voici les éléments clés du MVP :
 
