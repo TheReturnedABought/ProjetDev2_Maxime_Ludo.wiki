@@ -11,6 +11,12 @@ Le client souhaite créer un jeu d’aventure textuelle captivant ou les décisi
 L’objectif du client est d’immergé ses joueurs et de leur faire découvrir son monde via des énigmes.
 Il souhaite moderniser les jeux textuels.
 
+## Intervenant : 
+Le client est M.Ludo.
+les prestataires, Théo, Thomas et Luka.
+
+## Cible / Utilisateurs:
+Le jeu s'adresse principalement à des amateurs de jeux narratifs et d'aventures textuels, mais aussi à ceux qui apprécient les énigmes et les puzzles. Le client souhaite également attirer des joueurs curieux de découvrir une version modernisée des jeux textuels.
 
 ## Demandes fonctionnelles :
 1.	Narration dynamique/choix a embranchements
@@ -20,9 +26,9 @@ Il souhaite moderniser les jeux textuels.
 5.	Systèmes de sauvegarde.
 6.	Eventements aléatoires (dans certaines zones)
 7.	Pendant le combat et les moments critique le jouer doit gérer un « budget de caractères« !équilibrage
-8.      Options d’accebilité (ex : taille du texte)
+8.	Options d’accebilité (ex : taille du texte)
 9.      Navigation simple et intuitive : Commandes textuelles de base (« examiner porte », « utiliser clé », « parler à PNJ ») avec possibilité d'afficher l'inventaire via la commande « inventaire ».
-10.     Aide pour les débutants : Commande « aide » pour rappeler les commandes disponibles à tout moment.
+9.      Aide pour les débutants : Commande « aide » pour rappeler les commandes disponibles à tout moment.
 
 
 ## Contraintes :
