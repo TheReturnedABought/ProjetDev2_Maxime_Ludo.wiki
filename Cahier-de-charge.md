@@ -11,8 +11,6 @@ Le client souhaite créer un jeu d’aventure textuelle captivant ou les décisi
 L’objectif du client est d’immergé ses joueurs et de leur faire découvrir son monde via des énigmes.
 Il souhaite moderniser les jeux textuels.
 
-## Planification :
-Le projet est prévu sur une période de 2 mois. Le projet sera créé de façon itérative. Chaque membre de groupe créera les packages et puis au bout d’une semaine une analyse sera faite pour les besoins des prochaines itérations. 
 
 ## Demandes fonctionnelles :
 1.	Narration dynamique/choix a embranchements
@@ -33,3 +31,6 @@ La cliente souhaite que le développement de l’application soit effectué en P
 * Ambiance sonore discrète : Quelques bruitages légers pour renforcer l'immersion (porte qui s'ouvre, ambiance de forêt, etc.), sans dominer le texte.
 * Accessibilité : Taille du texte ajustable et possibilité de personnaliser les couleurs de fond et de texte (ex : fond noir avec texte blanc, fond sépia avec texte noir) pour améliorer la lisibilité.
 
+
+## Planification :
+Le projet est prévu sur une période de 2 mois. Le projet sera créé de façon itérative. Chaque membre de groupe créera les packages et puis au bout d’une semaine une analyse sera faite pour les besoins des prochaines itérations. 
