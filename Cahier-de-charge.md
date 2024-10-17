@@ -22,7 +22,7 @@ Il souhaite moderniser les jeux textuels.
 7.	Pendant le combat et les moments critique le jouer doit gérer un « budget de caractères« !équilibrage
 8.	Options d’accebilité (ex : taille du texte)
 9.      Navigation simple et intuitive : Commandes textuelles de base (« examiner porte », « utiliser clé », « parler à PNJ ») avec possibilité d'afficher l'inventaire via la commande « inventaire ».
-9.      Aide pour les débutants : Commande « aide » pour rappeler les commandes disponibles à tout moment.
+10.     Aide pour les débutants : Commande « aide » pour rappeler les commandes disponibles à tout moment.
 
 
 ## Contraintes :
