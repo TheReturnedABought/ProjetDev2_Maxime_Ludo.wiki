@@ -53,10 +53,9 @@ Le client prévoit un minimum de 17 000 euros pour le développement du jeu éte
 Le projet est prévu sur une période de 2 mois. Le projet sera créé de façon itérative. Chaque membre de groupe créera les packages et puis au bout d’une semaine une analyse sera faite pour les besoins des prochaines itérations. 
 
 ## Prototype / MVP : 
-Le Minimum Viable Product (MVP) doit inclure les fonctionnalités essentielles qui permettent déjà d'offrir une expérience immersive et engageante, sans complexité excessive. Elle permet de tester les mechaniques de base du projet.
+Le Minimum Viable Product (MVP) doit inclure les fonctionnalités essentielles qui permettent déjà d'offrir une expérience immersive et engageante, sans complexité excessive. Elle permet de tester les mécaniques de base du projet.
 
 Fonctionnalités du MVP :
 * Système de narration dynamique 
 * Système de choix à embranchements
 * Situtation initiale de l'histoire
-* Exemple d’énigme 
