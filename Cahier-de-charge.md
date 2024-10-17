@@ -14,14 +14,6 @@ Il souhaite moderniser les jeux textuels.
 ## Planification :
 Le projet est prévu sur une période de 2 mois. Le projet sera créé de façon itérative. Chaque membre de groupe créera les packages et puis au bout d’une semaine une analyse sera faite pour les besoins des prochaines itérations. 
 
-## Contraintes :
-La cliente souhaite que le développement de l’application soit effectué en Python pour fonctionner sur des ordinateurs (Windows/Linux/macOS) sans connexion Internet, avec des sauvegardes locales sous forme de fichiers texte.
-
-## Charte graphique / ergonomie :
-* Design minimaliste : Interface épurée, principalement en texte, sans éléments visuellement encombrants, pour éviter de distraire le joueur.
-* Ambiance sonore discrète : Quelques bruitages légers pour renforcer l'immersion (porte qui s'ouvre, ambiance de forêt, etc.), sans dominer le texte.
-* Accessibilité : Taille du texte ajustable et possibilité de personnaliser les couleurs de fond et de texte (ex : fond noir avec texte blanc, fond sépia avec texte noir) pour améliorer la lisibilité.
-
 ## Demandes fonctionnelles :
 1.	Narration dynamique/choix a embranchements
 2.	Mémoires des actions passés
@@ -32,4 +24,12 @@ La cliente souhaite que le développement de l’application soit effectué en P
 7.	Pendant le combat et les moments critique le jouer doit gérer un « budget de caractères« !équilibrage
 8.	Options d’accebilité (ex : taille du texte)
 
+
+## Contraintes :
+La cliente souhaite que le développement de l’application soit effectué en Python pour fonctionner sur des ordinateurs (Windows/Linux/macOS) sans connexion Internet, avec des sauvegardes locales sous forme de fichiers texte.
+
+## Charte graphique / ergonomie :
+* Design minimaliste : Interface épurée, principalement en texte, sans éléments visuellement encombrants, pour éviter de distraire le joueur.
+* Ambiance sonore discrète : Quelques bruitages légers pour renforcer l'immersion (porte qui s'ouvre, ambiance de forêt, etc.), sans dominer le texte.
+* Accessibilité : Taille du texte ajustable et possibilité de personnaliser les couleurs de fond et de texte (ex : fond noir avec texte blanc, fond sépia avec texte noir) pour améliorer la lisibilité.
 
