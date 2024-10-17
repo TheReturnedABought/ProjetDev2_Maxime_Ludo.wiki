@@ -36,58 +36,62 @@ Le jeu s'adresse principalement à des amateurs de jeux narratifs et d'aventures
 11. Aide pour les débutants : Commande « aide » pour rappeler les commandes disponibles à tout moment.
 
 
-##  Demandes fonctionnelles :
-1. Narration dynamique
+##  Demandes fonctionnelles : 
+
+### Narration dynamique
+
 Description : Les descriptions dans le jeu évoluent en fonction des actions du joueur. Par exemple, si le joueur prend un objet, les descriptions des lieux ou des personnages doivent refléter ce changement. Cela permet de créer un monde réactif où chaque action a un impact sur l’immersion et le déroulement de l’histoire.
 Objectif : Rendre l’histoire vivante et réactive, améliorant l’immersion et l’engagement du joueur.
 Type d’utilisateur concerné : Tous les joueurs.
 Priorité : Élevée, car c'est un élément central du gameplay narratif.
-2. Choix à embranchements
+
+### Choix à embranchements
+
 Description : Chaque décision prise par le joueur doit avoir des conséquences immédiates et tangibles sur le déroulement de l’histoire. Par exemple, une simple décision comme ouvrir ou fermer un chemin peut influencer les options futures du joueur.
 Objectif : Proposer une expérience personnalisée où les choix du joueur influencent directement le déroulement de l’histoire.
 Type d’utilisateur concerné : Tous les joueurs.
 Priorité : Élevée, car les choix à embranchements sont essentiels à la structure du jeu.
-3. Mémoire des actions passées
+### Mémoire des actions passées
 Description : Le jeu conserve une trace des actions effectuées par le joueur, ce qui permet au scénario et aux interactions avec les personnages de s'adapter en conséquence. Par exemple, un PNJ pourrait réagir différemment selon que le joueur l’a aidé ou non auparavant.
 Objectif : Ajouter de la profondeur au monde du jeu en rendant chaque action significative à long terme.
 Type d’utilisateur concerné : Tous les joueurs.
 Priorité : Moyenne, cela enrichit l’expérience mais peut être ajouté dans des itérations futures.
-4. Gestion d’inventaire
+### Gestion d’inventaire
 Description : Le joueur dispose d’un inventaire simple où il peut consulter, utiliser et combiner des objets. L’inventaire s'affiche via la commande « inventaire », et il est possible d’interagir avec les objets de manière textuelle sans menu complexe.
 Objectif : Permettre aux joueurs de gérer leurs objets de manière fluide et intuitive, renforçant l’immersion sans compliquer l’interface.
 Type d’utilisateur concerné : Tous les joueurs.
 Priorité : Élevée, car la gestion d’inventaire est une fonctionnalité de base dans les jeux d’aventure.
-5. Énigmes basées sur l’observation
+### Énigmes basées sur l’observation
 Description : Le jeu inclut des énigmes qui poussent le joueur à prêter attention aux descriptions et aux détails du monde textuel. Par exemple, un indice caché dans une description pourrait débloquer un passage ou un objet.
 Objectif : Encourager l’observation et la réflexion chez le joueur, ajoutant une dimension de puzzle à l’aventure.
 Type d’utilisateur concerné : Tous les joueurs, en particulier ceux attirés par les défis cognitifs.
 Priorité : Moyenne à élevée, car les énigmes sont importantes pour maintenir l’intérêt du joueur.
-6. Systèmes de sauvegarde
+### Systèmes de sauvegarde
 Description : Le jeu permet au joueur de sauvegarder sa progression localement, sous forme de fichiers texte, et de charger une partie sauvegardée à tout moment.
 Objectif : Offrir aux joueurs la possibilité de continuer leur partie à tout moment, une fonctionnalité essentielle pour les jeux d’aventure.
 Type d’utilisateur concerné : Tous les joueurs.
 Priorité : Élevée, car c’est une fonctionnalité essentielle pour la gestion de la progression.
-7. Événements aléatoires
+### Événements aléatoires
 Description : Dans certaines zones, des événements aléatoires peuvent se produire pour surprendre le joueur et rendre chaque partie unique. Par exemple, un monstre pourrait apparaître ou un passage secret pourrait se révéler uniquement à certains moments.
 Objectif : Introduire un facteur de variété et de rejouabilité dans l’aventure.
 Type d’utilisateur concerné : Tous les joueurs.
 Priorité : Moyenne, car cela apporte une richesse supplémentaire, mais peut être ajouté après le MVP.
-8. Budget de caractères en combat et moments critiques
+### Budget de caractères en combat et moments critiques
 Description : Pendant les combats ou dans des moments critiques, le joueur doit gérer un « budget de caractères », c’est-à-dire un nombre limité de mots pour interagir avec le jeu. Cela ajoute un niveau de stratégie aux situations tendues.
 Objectif : Augmenter la tension et l’implication du joueur lors des moments clés, tout en apportant une mécanique originale.
 Type d’utilisateur concerné : Tous les joueurs.
 Priorité : Moyenne à faible, pourrait être introduit après le MVP.
-9. Options d’accessibilité
+### Options d’accessibilité
 Description : Le jeu permet de personnaliser la taille du texte, ainsi que les couleurs de fond et de texte, afin d’améliorer la lisibilité et l’accessibilité pour tous les joueurs.
 Objectif : Rendre le jeu accessible à un large public, y compris les joueurs ayant des besoins visuels spécifiques.
 Type d’utilisateur concerné : Joueurs avec des besoins spécifiques.
 Priorité : Moyenne à élevée, car l'accessibilité est importante pour inclure un maximum de joueurs.
-10. Navigation simple et intuitive
+### Navigation simple et intuitive
 Description : Le jeu utilise des commandes textuelles de base, comme « examiner porte », « utiliser clé », « parler à PNJ », et permet d’afficher l’inventaire via la commande « inventaire ». L’objectif est de garder l'interface minimaliste tout en offrant une navigation fluide.
 Objectif : Faciliter l’utilisation du jeu pour les joueurs de tous niveaux, tout en restant fidèle aux jeux d’aventure textuels classiques.
 Type d’utilisateur concerné : Tous les joueurs.
 Priorité : Élevée, car cela fait partie des fondations du gameplay.
-11. Aide pour les débutants
+### Aide pour les débutants
 Description : Le joueur peut utiliser la commande « aide » à tout moment pour obtenir un rappel des commandes disponibles, facilitant la prise en main du jeu pour les novices.
 Objectif : Rendre le jeu accessible aux débutants et éviter la frustration liée à une mauvaise compréhension des commandes.
 Type d’utilisateur concerné : Joueurs novices.
