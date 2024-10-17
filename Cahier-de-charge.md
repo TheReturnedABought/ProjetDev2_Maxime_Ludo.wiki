@@ -59,3 +59,4 @@ Fonctionnalités du MVP :
 * Système de narration dynamique 
 * Système de choix à embranchements
 * Situtation initiale de l'histoire
+* Exemple d’énigme 
