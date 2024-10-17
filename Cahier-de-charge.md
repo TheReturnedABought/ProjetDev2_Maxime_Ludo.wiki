@@ -40,17 +40,25 @@ Le jeu s'adresse principalement à des amateurs de jeux narratifs et d'aventures
 
 ### Narration dynamique
 
-Description : Les descriptions dans le jeu évoluent en fonction des actions du joueur. Par exemple, si le joueur prend un objet, les descriptions des lieux ou des personnages doivent refléter ce changement. Cela permet de créer un monde réactif où chaque action a un impact sur l’immersion et le déroulement de l’histoire.
-Objectif : Rendre l’histoire vivante et réactive, améliorant l’immersion et l’engagement du joueur.
-Type d’utilisateur concerné : Tous les joueurs.
-Priorité : Élevée, car c'est un élément central du gameplay narratif.
+Description :
+Les descriptions dans le jeu évoluent en fonction des actions du joueur. Par exemple, si le joueur prend un objet, les descriptions des lieux ou des personnages doivent refléter ce changement. Cela permet de créer un monde réactif où chaque action a un impact sur l’immersion et le déroulement de l’histoire.
+Objectif :
+Rendre l’histoire vivante et réactive, améliorant l’immersion et l’engagement du joueur.
+Type d’utilisateur concerné : 
+Tous les joueurs.
+Priorité : 
+Élevée, car c'est un élément central du gameplay narratif.
 
 ### Choix à embranchements
 
-Description : Chaque décision prise par le joueur doit avoir des conséquences immédiates et tangibles sur le déroulement de l’histoire. Par exemple, une simple décision comme ouvrir ou fermer un chemin peut influencer les options futures du joueur.
-Objectif : Proposer une expérience personnalisée où les choix du joueur influencent directement le déroulement de l’histoire.
-Type d’utilisateur concerné : Tous les joueurs.
-Priorité : Élevée, car les choix à embranchements sont essentiels à la structure du jeu.
+**Description : **
+Chaque décision prise par le joueur doit avoir des conséquences immédiates et tangibles sur le déroulement de l’histoire. Par exemple, une simple décision comme ouvrir ou fermer un chemin peut influencer les options futures du joueur.
+**Objectif : **
+Proposer une expérience personnalisée où les choix du joueur influencent directement le déroulement de l’histoire.
+**Type d’utilisateur concerné : **
+Tous les joueurs.
+**Priorité : **
+Élevée, car les choix à embranchements sont essentiels à la structure du jeu.
 ### Mémoire des actions passées
 Description : Le jeu conserve une trace des actions effectuées par le joueur, ce qui permet au scénario et aux interactions avec les personnages de s'adapter en conséquence. Par exemple, un PNJ pourrait réagir différemment selon que le joueur l’a aidé ou non auparavant.
 Objectif : Ajouter de la profondeur au monde du jeu en rendant chaque action significative à long terme.
