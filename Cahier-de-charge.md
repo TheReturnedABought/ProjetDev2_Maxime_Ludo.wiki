@@ -19,17 +19,16 @@ les prestataires, Théo, Thomas et Luka.
 Le jeu s'adresse principalement à des amateurs de jeux narratifs et d'aventures textuels, mais aussi à ceux qui apprécient les énigmes et les puzzles. Le client souhaite également attirer des joueurs curieux de découvrir une version modernisée des jeux textuels.
 
 ## Demandes fonctionnelles :
-1.	Narration dynamique/choix a embranchements
-2.	Mémoires des actions passés
-3.	Gestions d’inventaire : Liste des objets, possibilité de les utiliser ou de les combiner, sans menu complexe.
-4.	Enigmes basées sur l’observations
-5.	Systèmes de sauvegarde.
-6.	Eventements aléatoires (dans certaines zones)
-7.	Pendant le combat et les moments critique le jouer doit gérer un « budget de caractères« !équilibrage
-8.	Options d’accebilité (ex : taille du texte)
-9.      Navigation simple et intuitive : Commandes textuelles de base (« examiner porte », « utiliser clé », « parler à PNJ ») avec possibilité d'afficher l'inventaire via la commande « inventaire ».
-9.      Aide pour les débutants : Commande « aide » pour rappeler les commandes disponibles à tout moment.
-
+1. Narration dynamique/choix a embranchements
+2. Mémoires des actions passés
+3. Gestions d’inventaire : Liste des objets, possibilité de les utiliser ou de les combiner, sans menu complexe.
+4. Enigmes basées sur l’observations
+5. Systèmes de sauvegarde.
+6. Eventements aléatoires (dans certaines zones)
+7. Pendant le combat et les moments critique le jouer doit gérer un « budget de caractères« !équilibrage
+8. Options d’accebilité (ex : taille du texte)
+9. Navigation simple et intuitive : Commandes textuelles de base (« examiner porte », « utiliser clé », « parler à PNJ ») avec possibilité d'afficher l'inventaire via la commande « inventaire ».
+10. Aide pour les débutants : Commande « aide » pour rappeler les commandes disponibles à tout moment.
 
 ## Contraintes :
 La cliente souhaite que le développement de l’application soit effectué en Python pour fonctionner sur des ordinateurs (Windows/Linux/macOS) sans connexion Internet, avec des sauvegardes locales sous forme de fichiers texte.
