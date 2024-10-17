@@ -13,6 +13,7 @@ Il souhaite moderniser les jeux textuels.
 
 ## Intervenant : 
 Client : Maxime Ludo.
+
 Prestataires : Théo Cahuzac, Thomas Girboux et Luka Maysashvili.
 
 ## Cible / Utilisateurs:
