@@ -58,3 +58,4 @@ Le Minimum Viable Product (MVP) doit inclure les fonctionnalités essentielles q
 Fonctionnalités du MVP :
 * Système de narration dynamique 
 * Système de choix à embranchements
+* Situtation initiale de l'histoire
