@@ -19,23 +19,6 @@ Prestataires : Théo Cahuzac, Thomas Girboux et Luka Maysashvili.
 ## Cible / Utilisateurs:
 Le jeu s'adresse principalement à des amateurs de jeux narratifs et d'aventures textuels, mais aussi à ceux qui apprécient les histoires profondes sans mais sans effets visuel complexes. Le client souhaite également attirer des joueurs curieux qui veulent plonger dans un univers avec juste leurs imaginations 
 
-## Demandes fonctionnelles :
-1. Narration dynamique
-> Les descriptions évoluent en fonction des actions du joueur, comme la prise d'un objet qui modifie les interactions avec le monde.
-> L’objectif est que l’histoire semble vivante et réactive dès le début.
-2. Choix a embranchements
-> Chaque décision doit avoir un impact immédiat, même simple (par exemple, ouvrir ou fermer un chemin).
-3. Mémoires des actions passés
-4. Gestions d’inventaire : Liste des objets, possibilité de les utiliser ou de les combiner, sans menu complexe.
-5. Enigmes basées sur l’observations
-6. Systèmes de sauvegarde.
-7. Eventements aléatoires (dans certaines zones)
-8. Pendant le combat et les moments critique le jouer doit gérer un « budget de caractères equilibre"
-9. Options d’accebilité (ex : taille du texte)
-10. Navigation simple et intuitive : Commandes textuelles de base (« examiner porte », « utiliser clé », « parler à PNJ ») avec possibilité d'afficher l'inventaire via la commande « inventaire ».
-11. Aide pour les débutants : Commande « aide » pour rappeler les commandes disponibles à tout moment.
-
-
 ##  Demandes fonctionnelles : 
 
 ### 1. Narration dynamique
