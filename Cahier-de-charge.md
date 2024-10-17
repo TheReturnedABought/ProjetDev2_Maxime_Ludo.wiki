@@ -25,7 +25,7 @@ Le jeu s'adresse principalement à des amateurs de jeux narratifs et d'aventures
 4. Enigmes basées sur l’observations
 5. Systèmes de sauvegarde.
 6. Eventements aléatoires (dans certaines zones)
-7. Pendant le combat et les moments critique le jouer doit gérer un « budget de caractères« !équilibrage
+7. Pendant le combat et les moments critique le jouer doit gérer un « budget de caractères equilibre"
 8. Options d’accebilité (ex : taille du texte)
 9. Navigation simple et intuitive : Commandes textuelles de base (« examiner porte », « utiliser clé », « parler à PNJ ») avec possibilité d'afficher l'inventaire via la commande « inventaire ».
 10. Aide pour les débutants : Commande « aide » pour rappeler les commandes disponibles à tout moment.
