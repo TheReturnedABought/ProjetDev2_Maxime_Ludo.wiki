@@ -1,1 +1,1 @@
-Welcome to the ProjetDev2_Maxime_Ludo wiki!
+Ceci est notre projet dans les cadre du cours de dev_2 de Xavier Dubruille et de Virginie Van Den Schrieck.
