@@ -13,7 +13,7 @@ Il souhaite moderniser les jeux textuels.
 
 ## Intervenant : 
 Le client est M.Ludo.
-les prestataires, Théo Cahuzac, Thomas et Luka.
+les prestataires, Théo Cahuzac, Thomas Girboux et Luka.
 
 ## Cible / Utilisateurs:
 Le jeu s'adresse principalement à des amateurs de jeux narratifs et d'aventures textuels, mais aussi à ceux qui apprécient les histoires profondes sans mais sans effets visuel complexes. Le client souhaite également attirer des joueurs curieux qui veulent plonger dans un univers avec juste leurs imaginations 
