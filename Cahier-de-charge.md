@@ -1,20 +1,20 @@
 # Demande de M. Ludo
 
 
-Présentation du projet :
+## Présentation du projet :
 Le client souhaite créer un jeu d’aventure textuelle captivant ou les décisions déroule une histoire différente. L’interface doit être simple et immersive pour que les joueurs sachent rentrer dans le monde et résoudre ces nombreuses énigmes.
 
-Objectif du client :
+## Objectif du client :
 L’objectif du client est d’immergé ses joueurs et de leur faire découvrir son monde via des énigmes.
 Il souhaite moderniser les jeux textuels.
 
-Planification :
+## Planification :
 Le projet est prévu sur une période de 2 mois. Le projet sera créé de façon itérative. Chaque membre de groupe créera les packages et puis au bout d’une semaine une analyse sera faite pour les besoins des prochaines itérations. 
 
-Contraintes :
+## Contraintes :
 La cliente souhaite que le développement de l’application soit effectué en Python pour fonctionner sur des ordinateurs (Windows/Linux/macOS) sans connexion Internet, avec des sauvegardes locales sous forme de fichiers texte.
 
-Demandes fonctionnelles :
+## Demandes fonctionnelles :
 1.	Narration dynamique/choix a embranchements
 2.	Mémoires des actions passés
 3.	Gestions d’inventaire.
