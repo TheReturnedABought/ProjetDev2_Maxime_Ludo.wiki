@@ -46,6 +46,7 @@ La cliente souhaite que le développement de l’application soit effectué en P
 
 ## Enveloppe budgétaire : 
 Le client prévoit un minimum de 17 000 euros pour le développement du jeu étendu sur une durée de 1000 heures soit 17 euros/h HTVA. Le budget peut être augmenter si des imprévus surviennent.
+
 (En realité on est etudiant et donc notre budget est 0 euros et est fait dans un cadre educatif)
 
 ## Planification :
