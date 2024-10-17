@@ -12,8 +12,8 @@ L’objectif du client est d’immergé ses joueurs et de leur faire découvrir 
 Il souhaite moderniser les jeux textuels.
 
 ## Intervenant : 
-Le client est M.Ludo.
-les prestataires, Théo Cahuzac, Thomas Girboux et Luka.
+Client : Maxime Ludo.
+Prestataires : Théo Cahuzac, Thomas Girboux et Luka Maysashvili.
 
 ## Cible / Utilisateurs:
 Le jeu s'adresse principalement à des amateurs de jeux narratifs et d'aventures textuels, mais aussi à ceux qui apprécient les histoires profondes sans mais sans effets visuel complexes. Le client souhaite également attirer des joueurs curieux qui veulent plonger dans un univers avec juste leurs imaginations 
