@@ -41,3 +41,15 @@ La cliente souhaite que le développement de l’application soit effectué en P
 
 ## Planification :
 Le projet est prévu sur une période de 2 mois. Le projet sera créé de façon itérative. Chaque membre de groupe créera les packages et puis au bout d’une semaine une analyse sera faite pour les besoins des prochaines itérations. 
+
+## Prototype / MVP : 
+Le Minimum Viable Product (MVP) doit inclure les fonctionnalités essentielles qui permettent déjà d'offrir une expérience immersive et engageante, sans complexité excessive. Voici les éléments clés du MVP :
+
+Fonctionnalités du MVP :
+* Système de narration dynamique :
+
+Les descriptions évoluent en fonction des actions du joueur, comme la prise d'un objet qui modifie les interactions avec le monde.
+L’objectif est que l’histoire semble vivante et réactive dès le début.
+* Système de choix à embranchements :
+
+Chaque décision doit avoir un impact immédiat, même simple (par exemple, ouvrir ou fermer un chemin).
