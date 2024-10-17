@@ -40,17 +40,13 @@ Le jeu s'adresse principalement à des amateurs de jeux narratifs et d'aventures
 
 ### Narration dynamique
 
-Description :
-
 Les descriptions dans le jeu évoluent en fonction des actions du joueur. Par exemple, si le joueur prend un objet, les descriptions des lieux ou des personnages doivent refléter ce changement. Cela permet de créer un monde réactif où chaque action a un impact sur l’immersion et le déroulement de l’histoire.
 Objectif :
 
-Rendre l’histoire vivante et réactive, améliorant l’immersion et l’engagement du joueur.
+> Rendre l’histoire vivante et réactive, améliorant l’immersion et l’engagement du joueur.
 Type d’utilisateur concerné : Tous les joueurs.
 
-Priorité : 
-
-Élevée, car c'est un élément central du gameplay narratif.
+Priorité : Élevée, car c'est un élément central du gameplay narratif.
 
 ### Choix à embranchements
 
