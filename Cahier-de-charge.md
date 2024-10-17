@@ -1,5 +1,8 @@
 # Demande de M. Ludo
 
+## Présentation du client :
+Maxime Ludo est une entrepreneure spécialisée dans le développement de jeux vidéo indépendants, avec une expertise centrée sur les aventures narratives. Son projet actuel consiste à créer un jeu d’aventure textuel, basé sur une narration dynamique et des choix à embranchements qui influencent le déroulement de l’histoire. Travaillant principalement seule, elle collabore ponctuellement avec des freelances pour des tâches spécifiques comme l'optimisation du code ou la création musicale.
+
 
 ## Présentation du projet :
 Le client souhaite créer un jeu d’aventure textuelle captivant ou les décisions déroule une histoire différente. L’interface doit être simple et immersive pour que les joueurs sachent rentrer dans le monde et résoudre ces nombreuses énigmes.
