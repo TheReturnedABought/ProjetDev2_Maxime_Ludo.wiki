@@ -93,7 +93,7 @@ Dans certaines zones, des événements aléatoires peuvent se produire pour surp
 
 ### 8. Budget de caractères en combat et moments critiques
 
-Pendant les combats ou dans des moments critiques, le joueur doit gérer un « budget de caractères », c’est-à-dire un nombre limité de lettre pour interagir avec le jeu. Cela ajoute un niveau de stratégie aux situations tendues.
+Pendant les combats ou dans des moments critiques, le joueur doit gérer un « budget de caractères », c’est-à-dire un nombre limité de lettre pour interagir avec le jeu pendant chaque tour de combat. Cela ajoute un niveau de stratégie aux situations tendues.
 
 >**Objectif** : Augmenter la tension et l’implication du joueur lors des moments clés, tout en apportant une mécanique originale.
 
