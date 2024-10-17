@@ -24,4 +24,4 @@ Demandes fonctionnelles :
 7.	Pendant le combat et les moments critique le jouer doit gérer un « budget de caractères« !équilibrage
 8.	Options d’accebilité (ex : taille du texte)
 
-Coucou c'est Théo
+
