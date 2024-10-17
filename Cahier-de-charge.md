@@ -15,12 +15,13 @@ Il souhaite moderniser les jeux textuels.
 ## Demandes fonctionnelles :
 1.	Narration dynamique/choix a embranchements
 2.	Mémoires des actions passés
-3.	Gestions d’inventaire.
+3.	Gestions d’inventaire : Liste des objets, possibilité de les utiliser ou de les combiner, sans menu complexe.
 4.	Enigmes basées sur l’observations
 5.	Systèmes de sauvegarde.
 6.	Eventements aléatoires (dans certaines zones)
 7.	Pendant le combat et les moments critique le jouer doit gérer un « budget de caractères« !équilibrage
 8.	Options d’accebilité (ex : taille du texte)
+9.      Navigation simple et intuitive : Commandes textuelles de base (« examiner porte », « utiliser clé », « parler à PNJ ») avec possibilité d'afficher l'inventaire via la commande « inventaire ».
 
 
 ## Contraintes :
