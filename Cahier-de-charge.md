@@ -5,11 +5,11 @@ Maxime Ludo est une entrepreneure spécialisée dans le développement de jeux v
 
 
 ## Présentation du projet :
-Le client souhaite créer un jeu d’aventure textuelle captivant ou les décisions déroule une histoire différente. L’interface doit être simple et immersive pour que les joueurs sachent rentrer dans le monde et résoudre ces nombreuses énigmes.
+Le client souhaite créer un jeu d’aventure textuelle captivant où les décisions façonnent une histoire différente. L’interface doit être simple et immersive pour que les joueurs sachent rentrer dans le monde et résoudre ces nombreuses énigmes.
 
 ## Objectif du client :
-L’objectif du client est d’immergé ses joueurs et de leur faire découvrir son monde via des énigmes.
-Il souhaite moderniser les jeux textuels.
+L’objectif du client est d’immerger les joueurs et de leur faire découvrir son monde via des énigmes.
+Le client souhaite moderniser les jeux textuels.
 
 ## Intervenant : 
 Client : Maxime Ludo.
@@ -17,7 +17,7 @@ Client : Maxime Ludo.
 Prestataires : Théo Cahuzac, Thomas Girboux et Luka Maysashvili.
 
 ## Cible / Utilisateurs:
-Le jeu s'adresse principalement à des amateurs de jeux narratifs et d'aventures textuels, mais aussi à ceux qui apprécient les histoires profondes sans mais sans effets visuel complexes. Le client souhaite également attirer des joueurs curieux qui veulent plonger dans un univers avec juste leurs imaginations 
+Le jeu s'adresse principalement à des amateurs de jeux narratifs et d'aventures textuels, mais aussi à ceux qui apprécient les histoires profondes, mais sans effets visuel complexes. Le client souhaite également attirer des joueurs curieux qui veulent se plonger dans un nouvel univers grâce à leurs imaginations 
 
 ##  Demandes fonctionnelles : 
 
@@ -41,17 +41,7 @@ Chaque décision prise par le joueur doit avoir des conséquences immédiates et
 
 >**Priorité** : Élevée, car les choix à embranchements sont essentiels à la structure du jeu.
 
-### 3. Mémoire des actions passées
-
-Le jeu conserve une trace des actions effectuées par le joueur, ce qui permet au scénario et aux interactions avec les personnages de s'adapter en conséquence. Par exemple, un PNJ pourrait réagir différemment selon que le joueur l’a aidé ou non auparavant.
-
->**Objectif** : Ajouter de la profondeur au monde du jeu en rendant chaque action significative à long terme.
-
->**Type d’utilisateur** : Tous les joueurs.
-
->**Priorité** : Moyenne, cela enrichit l’expérience mais peut être ajouté dans des itérations futures.
-
-### 4. Gestion d’inventaire
+### 3. Gestion d’inventaire
 
 Le joueur dispose d’un inventaire simple où il peut consulter, utiliser et combiner des objets. L’inventaire s'affiche via la commande « inventaire », et il est possible d’interagir avec les objets de manière textuelle sans menu complexe.
 
@@ -61,17 +51,7 @@ Le joueur dispose d’un inventaire simple où il peut consulter, utiliser et co
 
 >**Priorité** : Élevée, car la gestion d’inventaire est une fonctionnalité de base dans les jeux d’aventure.
 
-### 5. Énigmes basées sur l’observation
-
-Le jeu inclut des énigmes qui poussent le joueur à prêter attention aux descriptions et aux détails du monde textuel. Par exemple, un indice caché dans une description pourrait débloquer un passage ou un objet.
-
->**Objectif** : Encourager l’observation et la réflexion chez le joueur, ajoutant une dimension de puzzle à l’aventure.
-
->**Type d’utilisateur** : Tous les joueurs, en particulier ceux attirés par les défis cognitifs.
-
->**Priorité** : Moyenne à élevée, car les énigmes sont importantes pour maintenir l’intérêt du joueur.
-
-### 6. Systèmes de sauvegarde
+### 4. Systèmes de sauvegarde
 
 Le jeu permet au joueur de sauvegarder sa progression localement, sous forme de fichiers texte, et de charger une partie sauvegardée à tout moment.
 
@@ -81,27 +61,27 @@ Le jeu permet au joueur de sauvegarder sa progression localement, sous forme de 
 
 >**Priorité** : Élevée, car c’est une fonctionnalité essentielle pour la gestion de la progression.
 
-### 7. Événements aléatoires
+### 5. Navigation simple et intuitive
 
-Dans certaines zones, des événements aléatoires peuvent se produire pour surprendre le joueur et rendre chaque partie unique. Par exemple, un monstre pourrait apparaître ou un passage secret pourrait se révéler uniquement à certains moments.
+Le jeu utilise des commandes textuelles de base, comme « examiner porte », « utiliser clé », « parler à PNJ¹ », et permet d’afficher l’inventaire via la commande « inventaire ». L’objectif est de garder l'interface minimaliste tout en offrant une navigation fluide.
 
->**Objectif** : Introduire un facteur de variété et de rejouabilité dans l’aventure.
-
->**Type d’utilisateur** : Tous les joueurs.
-
->**Priorité** : Moyenne, car cela apporte une richesse supplémentaire, mais peut être ajouté après le MVP.
-
-### 8. Budget de caractères en combat et moments critiques
-
-Pendant les combats ou dans des moments critiques, le joueur doit gérer un « budget de caractères », c’est-à-dire un nombre limité de lettre pour interagir avec le jeu pendant chaque tour de combat. Cela ajoute un niveau de stratégie aux situations tendues.
-
->**Objectif** : Augmenter la tension et l’implication du joueur lors des moments clés, tout en apportant une mécanique originale.
+>**Objectif** : Faciliter l’utilisation du jeu pour les joueurs de tous niveaux, tout en restant fidèle aux jeux d’aventure textuels classiques.
 
 >**Type d’utilisateur** : Tous les joueurs.
 
->**Priorité** : Moyenne à faible, pourrait être introduit après le MVP.
+>**Priorité** : Élevée, car cela fait partie des fondations du gameplay.
 
-### 9. Options d’accessibilité
+### 6. Énigmes basées sur l’observation
+
+Le jeu inclut des énigmes qui poussent le joueur à prêter attention aux descriptions et aux détails du monde textuel. Par exemple, un indice caché dans une description pourrait débloquer un passage ou un objet.
+
+>**Objectif** : Encourager l’observation et la réflexion chez le joueur, ajoutant une dimension de puzzle à l’aventure.
+
+>**Type d’utilisateur** : Tous les joueurs, en particulier ceux attirés par les défis cognitifs.
+
+>**Priorité** : Moyenne à élevée, car les énigmes sont importantes pour maintenir l’intérêt du joueur.
+
+### 7. Options d’accessibilité
 
 Le jeu permet de personnaliser la taille du texte, ainsi que les couleurs de fond et de texte, afin d’améliorer la lisibilité et l’accessibilité pour tous les joueurs.
 
@@ -111,15 +91,35 @@ Le jeu permet de personnaliser la taille du texte, ainsi que les couleurs de fon
 
 >**Priorité** : Moyenne à élevée, car l'accessibilité est importante pour inclure un maximum de joueurs.
 
-### 10. Navigation simple et intuitive
+### 8. Mémoire des actions passées
 
-Le jeu utilise des commandes textuelles de base, comme « examiner porte », « utiliser clé », « parler à PNJ », et permet d’afficher l’inventaire via la commande « inventaire ». L’objectif est de garder l'interface minimaliste tout en offrant une navigation fluide.
+Le jeu conserve une trace des actions effectuées par le joueur, ce qui permet au scénario et aux interactions avec les personnages de s'adapter en conséquence. Par exemple, un PNJ¹ pourrait réagir différemment selon que le joueur l’a aidé ou non auparavant.
 
->**Objectif** : Faciliter l’utilisation du jeu pour les joueurs de tous niveaux, tout en restant fidèle aux jeux d’aventure textuels classiques.
+>**Objectif** : Ajouter de la profondeur au monde du jeu en rendant chaque action significative à long terme.
 
 >**Type d’utilisateur** : Tous les joueurs.
 
->**Priorité** : Élevée, car cela fait partie des fondations du gameplay.
+>**Priorité** : Moyenne, cela enrichit l’expérience mais peut être ajouté dans des itérations futures.
+
+### 9. Événements aléatoires
+
+Dans certaines zones, des événements aléatoires peuvent se produire pour surprendre le joueur et rendre chaque partie unique. Par exemple, un monstre pourrait apparaître ou un passage secret pourrait se révéler uniquement à certains moments.
+
+>**Objectif** : Introduire un facteur de variété et de rejouabilité dans l’aventure.
+
+>**Type d’utilisateur** : Tous les joueurs.
+
+>**Priorité** : Moyenne, car cela apporte une richesse supplémentaire, mais peut être ajouté après le MVP.
+
+### 10. Budget de caractères en combat et moments critiques
+
+Pendant les combats ou dans des moments critiques, le joueur doit gérer un « budget de caractères », c’est-à-dire un nombre limité de lettre pour interagir avec le jeu pendant chaque tour de combat. Cela ajoute un niveau de stratégie aux situations tendues.
+
+>**Objectif** : Augmenter la tension et l’implication du joueur lors des moments clés, tout en apportant une mécanique originale.
+
+>**Type d’utilisateur** : Tous les joueurs.
+
+>**Priorité** : Moyenne à faible, pourrait être introduit après le MVP.
 
 ### 11. Aide pour les débutants
 
@@ -131,10 +131,11 @@ Le joueur peut utiliser la commande « aide » à tout moment pour obtenir un ra
 
 >**Priorité** : Moyenne, cela peut être introduit dans une version ultérieure.
 
-
+***
+¹ - _PNJ = Personnage non-joueur, non-contrôlée par le joueur._
 
 ## Contraintes :
-La cliente souhaite que le développement de l’application soit effectué en Python pour fonctionner sur des ordinateurs (Windows/Linux/macOS) sans connexion Internet, avec des sauvegardes locales sous forme de fichiers texte. Le code doit etre lisible et accessible.
+Le client souhaite que l’application soit développée en Python pour fonctionner sur des ordinateurs (Windows/Linux/macOS) sans connexion Internet, avec des sauvegardes locales sous forme de fichiers texte. Le code doit être lisible et accessible.
 
 ## Charte graphique / ergonomie :
 * Design minimaliste : Interface épurée, principalement en texte, sans éléments visuellement encombrants, pour éviter de distraire le joueur.
@@ -155,4 +156,4 @@ Le Minimum Viable Product (MVP) doit inclure les fonctionnalités essentielles q
 Fonctionnalités du MVP :
 * Système de narration dynamique 
 * Système de choix à embranchements
-* Situtation initiale de l'histoire
+* Situation initiale de l'histoire
