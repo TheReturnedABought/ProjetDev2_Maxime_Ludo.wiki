@@ -154,6 +154,6 @@ Le projet est prévu sur une période de 2 mois. Le projet sera créé de façon
 Le Minimum Viable Product (MVP) doit inclure les fonctionnalités essentielles qui permettent déjà d'offrir une expérience immersive et engageante, sans complexité excessive. Elle permet de tester les mécaniques de base du projet.
 
 Fonctionnalités du MVP :
-* Système de narration dynamique 
-* Système de choix à embranchements
+* Système de narration dynamique basique
+* Système de choix à embranchements simple 
 * Situation initiale de l'histoire
