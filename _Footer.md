@@ -1,1 +1,1 @@
-Footer
+[Footer](https://chatgpt.com/share/671ab9b7-14d4-800c-a574-5fc64bcabb36)
