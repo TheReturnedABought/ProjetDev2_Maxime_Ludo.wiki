@@ -48,3 +48,5 @@
     Pre-condition: Status effects should be defined for the character.
     Post-condition: Applies effects that modify the character's attributes.
     """
+
+fichier du code: https://github.com/TheReturnedABought/ProjetDev2_Maxime_Ludo/blob/main/classes/Character.py
