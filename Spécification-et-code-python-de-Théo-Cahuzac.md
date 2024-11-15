@@ -39,9 +39,9 @@
         """
 
 
-Méthode : "def is_alive(self):"
-Signatures associés : "is_alive"
-Spécifications : 
+### Méthode : "def is_alive(self):"
+### Signatures associés : "is_alive"
+### Spécifications : 
         """
         PRE : doit avoir des point de vie assigné dans __init__
         POST : renvoie true si personnage "mort", sinon false
