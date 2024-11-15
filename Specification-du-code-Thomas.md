@@ -45,8 +45,6 @@
 ### # Spécifications :
 
     """
-    Method: apply_status_effects
-    ----------------------------
     Pre-condition: Status effects should be defined for the character.
     Post-condition: Applies effects that modify the character's attributes.
     """
