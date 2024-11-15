@@ -30,22 +30,29 @@
         """
 
 
-### Méthode : "def deal_attack(self, target):"
-### Signatures associés : "deal_attack"
+### Méthode : "def equip(self):"
+### Signatures associés : "equip"
 ### Spécifications :
         """
-        PRE : target est une instance de Character et est en "vie" 
-        POST : la santé de la cible est diminuée du montant de damage 
+        PRE: Lobjet doit être dans l'inventaire et ne doit pas être déjà équipé.
+        POST: L'objet est marqué comme équipé.
+        Raise: Erreur si l'objet est déjà équipé.
+
         """
 
 
-### Méthode : "def is_alive(self):"
-### Signatures associés : "is_alive"
+### Méthode : "def unequip(self):"
+### Signatures associés : "unequip"
 ### Spécifications : 
         """
-        PRE : doit avoir des point de vie assigné dans __init__
-        POST : renvoie true si personnage "mort", sinon false
+        PRE: L'objet doit être équipé.
+        POST:L'objet n'est plus marqué comme équipé.
+        RAISE: RunTimeError si l'objet n'est pas équipé.
+
         """
 
 
 ###Fichier de code : 
+
+Pour les 3 premiers : https://github.com/TheReturnedABought/ProjetDev2_Maxime_Ludo/blob/main/classes/Player.py
+Pour les 2 derniers : https://github.com/TheReturnedABought/ProjetDev2_Maxime_Ludo/blob/main/classes/Item.py
