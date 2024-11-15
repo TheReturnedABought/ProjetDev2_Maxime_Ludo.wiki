@@ -1,6 +1,6 @@
-Méthode : "add_to_inventory"
-Signatures associés : "def add_to_inventory(self, item):"
-Spécifications : 
+### Méthode : "add_to_inventory"
+### Signatures associés : "def add_to_inventory(self, item):"
+### Spécifications : 
         """
         Ajoute un objet désigné à l'inventaire du personnage.
         
@@ -8,9 +8,9 @@ Spécifications :
         Post : l'item doit être dans l'inventaire après l'ajout.
 
         """
-Méthode :"remove_from_inventory"
-Signatures associés : "def remove_from_inventory(self, item):"
-Spécifications :
+### Méthode : "remove_from_inventory"
+### Signatures associés : "def remove_from_inventory(self, item):"
+### Spécifications :
         """
         Enlève un item désigné à l'inventaire du personnage.
         
@@ -19,9 +19,9 @@ Spécifications :
         """
 
 
-Méthode : "def get_inventory(self):"
-Signatures associés :"get_inventory"
-Spécifications :
+### Méthode : "def get_inventory(self):"
+### Signatures associés :"get_inventory"
+### Spécifications :
         """
         Montre l'inventaire à l'écran.
         
@@ -30,9 +30,9 @@ Spécifications :
         """
 
 
-Méthode : "def deal_attack(self, target):"
-Signatures associés : "deal_attack"
-Spécifications :
+### Méthode : "def deal_attack(self, target):"
+### Signatures associés : "deal_attack"
+### Spécifications :
         """
         PRE : target est une instance de Character et est en "vie" 
         POST : la santé de la cible est diminuée du montant de damage 
