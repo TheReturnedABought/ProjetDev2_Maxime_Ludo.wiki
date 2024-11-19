@@ -14,6 +14,7 @@
         
         PRE : item doit être dans l'inventaire, inventaire.
         POST: item doit avoir disparu de l'inventaire.
+        RAISE : renvoie une erreur si item n'est pas dans l'inventaire 
         """
 
 
@@ -32,9 +33,9 @@
 ### Signatures associés : "equip"
 ### Spécifications :
         """
-        PRE: Lobjet doit être dans l'inventaire et ne doit pas être déjà équipé.
+        PRE: L'objet doit être dans l'inventaire.
         POST: L'objet est marqué comme équipé.
-        Raise: Erreur si l'objet est déjà équipé.
+        Raise: renvoie une erreur si l'objet est déjà équipé.
 
         """
 
