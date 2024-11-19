@@ -4,7 +4,7 @@
         """
         
         PRE : item est une string représentant un objet physique.
-        Post : l'item doit être dans l'inventaire après l'ajout.
+        Post : l'item est dans l'inventaire après l'ajout.
 
         """
 ### Méthode : "remove_from_inventory"
@@ -12,8 +12,8 @@
 ### Spécifications :
         """
         
-        PRE : item doit être dans l'inventaire, inventaire.
-        POST: item doit avoir disparu de l'inventaire.
+        PRE : L'item que le joueur veut retirer.
+        POST: Renvoie que l'item n'est plus dans l'inventaire.
         RAISE : renvoie une erreur si item n'est pas dans l'inventaire 
         """
 
@@ -24,8 +24,9 @@
         """
         Montre l'inventaire à l'écran sous forme de liste avec puce.
 
-        PRE : l'inventaire doit être initialiser et capable de recevoir des items.
+        PRE : l'inventaire initialisé.
         POST: retourne l'inventaire sous forme de liste avec puce.
+        RAISE : renvoie "inventaire vide" si l'inventaire est vide
         """
 
 
@@ -33,9 +34,9 @@
 ### Signatures associés : "equip"
 ### Spécifications :
         """
-        PRE: L'objet doit être dans l'inventaire.
+        PRE: L'objet que le joueur veux équiper.
         POST: L'objet est marqué comme équipé.
-        Raise: renvoie une erreur si l'objet est déjà équipé.
+        Raise: renvoie une erreur si l'objet est déjà équipé ou si il n'y a aucun objet dans l'inventaire.
 
         """
 
@@ -44,7 +45,7 @@
 ### Signatures associés : "unequip"
 ### Spécifications : 
         """
-        PRE: L'objet doit être équipé.
+        PRE: L'objet équipé.
         POST:L'objet n'est plus marqué comme équipé.
         RAISE: RunTimeError si l'objet n'est pas équipé.
 
