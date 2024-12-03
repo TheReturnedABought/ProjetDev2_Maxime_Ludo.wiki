@@ -3,8 +3,10 @@
 ### Spécifications : 
         """
         
+        Ajoute dans l'inventaire (liste) "item" qui est une string
+        
         PRE : item est une string représentant un objet physique.
-        Post : l'item est dans l'inventaire après l'ajout.
+        POST: l'item est dans l'inventaire après l'ajout.
 
         """
 ### Méthode : "remove_from_inventory"
@@ -12,9 +14,11 @@
 ### Spécifications :
         """
         
+        Enlève de l'inventaire (liste) "item" qui est un string
+        
         PRE : L'item que le joueur veut retirer.
         POST: Renvoie que l'item n'est plus dans l'inventaire.
-        RAISE : renvoie une erreur si item n'est pas dans l'inventaire 
+        RAISE : renvoie une erreur si item n'est pas dans l'inventaire
         """
 
 
@@ -22,11 +26,10 @@
 ### Signatures associés :"get_inventory"
 ### Spécifications :
         """
-        Montre l'inventaire à l'écran sous forme de liste avec puce.
+        prend la liste "inventory" et la transmet à une fonction "show_inventory"
 
         PRE : l'inventaire initialisé.
-        POST: retourne l'inventaire sous forme de liste avec puce.
-        RAISE : renvoie "inventaire vide" si l'inventaire est vide
+        POST: retourne l'appel à la fonction show_inventory(self.inventory).
         """
 
 
@@ -34,8 +37,11 @@
 ### Signatures associés : "equip"
 ### Spécifications :
         """
-        PRE: L'objet que le joueur veux équiper.
-        POST: L'objet est marqué comme équipé.
+        "équipe" l'item, le marque comme "dans la main" du joueur.
+
+        PRE:
+        POST:Si "equiped = False" on le change en vrai. 
+            Si il a un slot (le paramètre slot a une valeur tel que main, tête) : L'objet est marqué comme équipé.
         Raise: renvoie une erreur si l'objet est déjà équipé ou si il n'y a aucun objet dans l'inventaire.
 
         """
@@ -45,8 +51,10 @@
 ### Signatures associés : "unequip"
 ### Spécifications : 
         """
-        PRE: L'objet équipé.
-        POST:L'objet n'est plus marqué comme équipé.
+        "Déséquipe" l'item de la main du joueur.
+        
+        PRE: 
+        POST:L'objet n'est plus marqué comme équipé et le paramètre slot prend la valeur None.
         RAISE: RunTimeError si l'objet n'est pas équipé.
 
         """
